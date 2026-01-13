@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PixelCraft - Agencia digital especializada en diseño web, desarrollo y marketing">
+    <title>PixelCraft - Agencia Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVEGACIÓN
+         ============================================ -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">PixelCraft</a>
+            
+            <!-- Menú hamburguesa (móvil) -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <!-- Menú de navegación -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#portafolio">Portafolio</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         SECCIÓN HERO
+         ============================================ -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Creamos experiencias digitales increíbles</h1>
+            <p>Diseño web moderno, desarrollo a medida y estrategias digitales que transforman tu negocio</p>
+            <a href="#contacto" class="cta-button">Comienza tu proyecto</a>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN SERVICIOS
+         ============================================ -->
+    <section class="servicios" id="servicios">
+        <div class="container">
+            <h2 class="section-title fade-in">Nuestros Servicios</h2>
+            
+            <!-- Grid de servicios -->
+            <div class="servicios-grid">
+                <div class="servicio-card fade-in">
+                    <div class="servicio-icon">🎨</div>
+                    <h3>Diseño Web</h3>
+                    <p>Interfaces modernas y atractivas que cautivan a tu audiencia desde el primer clic.</p>
+                </div>
+
+                <div class="servicio-card fade-in">
+                    <div class="servicio-icon">💻</div>
+                    <h3>Desarrollo</h3>
+                    <p>Código limpio, eficiente y escalable para proyectos de cualquier tamaño.</p>
+                </div>
+
+                <div class="servicio-card fade-in">
+                    <div class="servicio-icon">📱</div>
+                    <h3>Apps Móviles</h3>
+                    <p>Aplicaciones nativas y multiplataforma con la mejor experiencia de usuario.</p>
+                </div>
+
+                <div class="servicio-card fade-in">
+                    <div class="servicio-icon">🚀</div>
+                    <h3>Marketing Digital</h3>
+                    <p>Estrategias que impulsan tu presencia online y generan resultados reales.</p>
+                </div>
+
+                <div class="servicio-card fade-in">
+                    <div class="servicio-icon">🔍</div>
+                    <h3>SEO</h3>
+                    <p>Optimización para motores de búsqueda que te pone en el mapa digital.</p>
+                </div>
+
+                <div class="servicio-card fade-in">
+                    <div class="servicio-icon">⚡</div>
+                    <h3>Consultoría</h3>
+                    <p>Asesoramiento experto para tomar las mejores decisiones tecnológicas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN PORTAFOLIO
+         ============================================ -->
+    <section class="portafolio" id="portafolio">
+        <div class="container">
+            <h2 class="section-title fade-in">Proyectos Destacados</h2>
+            
+            <!-- Grid de portafolio -->
+            <div class="portafolio-grid">
+                <div class="portafolio-item">
+                    <div class="portafolio-overlay">E-commerce Premium</div>
+                </div>
+                <div class="portafolio-item">
+                    <div class="portafolio-overlay">App Financiera</div>
+                </div>
+                <div class="portafolio-item">
+                    <div class="portafolio-overlay">Dashboard Analytics</div>
+                </div>
+                <div class="portafolio-item">
+                    <div class="portafolio-overlay">Landing Page</div>
+                </div>
+                <div class="portafolio-item">
+                    <div class="portafolio-overlay">Sitio Corporativo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECCIÓN CONTACTO
+         ============================================ -->
+    <section class="contacto" id="contacto">
+        <div class="contacto-container">
+            <h2 class="section-title">Hablemos de tu proyecto</h2>
+            
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer>
+        <p>&copy; 2025 PixelCraft. Diseñado con ❤️ para tu examen de HTML/CSS</p>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
